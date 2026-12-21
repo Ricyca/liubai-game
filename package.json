@@ -1,0 +1,14 @@
+{
+  "name": "liubai-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "留白 · AI 时代的人生存游戏 — 3–5 人手机联机桌游",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
